@@ -1,0 +1,830 @@
+[
+ {
+  "date": "2026-11-01",
+  "delivered": {
+   "red": 910,
+   "yellow": 420,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 3754,
+   "yellow": 1386,
+   "glass": 3606,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 2,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-02",
+  "delivered": {
+   "red": 1430,
+   "yellow": 1680,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 1235,
+   "yellow": 910,
+   "glass": 320,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 3949,
+   "yellow": 2156,
+   "glass": 3286,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-03",
+  "delivered": {
+   "red": 1105,
+   "yellow": 490,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 1495,
+   "yellow": 910,
+   "glass": 640,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 3559,
+   "yellow": 1736,
+   "glass": 2646,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-04",
+  "reported": true,
+  "photos_loaded": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0,
+  "stock_report": false,
+  "delivered": {
+   "red": 325,
+   "yellow": 350,
+   "glass": 320
+  },
+  "collected": {
+   "red": 1560,
+   "yellow": 980
+  },
+  "stock": null,
+  "note": "No stock report was posted for this day. Delivered figures are from InfinityBox delivery challans, collected figures from BT gate passes."
+ },
+ {
+  "date": "2026-11-05",
+  "reported": true,
+  "photos_loaded": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0,
+  "stock_report": false,
+  "delivered": {
+   "red": 455,
+   "yellow": 630
+  },
+  "collected": {
+   "red": 585,
+   "yellow": 770
+  },
+  "stock": null,
+  "note": "No stock report was posted for this day. Delivered figures are from InfinityBox delivery challans, collected figures from BT gate passes."
+ },
+ {
+  "date": "2026-11-06",
+  "reported": true,
+  "photos_loaded": true,
+  "dc_photos": 1,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "other_photos": 0,
+  "stock_report": false,
+  "delivered": {
+   "red": 845,
+   "yellow": 350
+  },
+  "collected": null,
+  "stock": null,
+  "note": "No stock report was posted for this day. Delivered figures are from InfinityBox delivery challans; no BT gate pass was posted, so collections are not on record."
+ },
+ {
+  "date": "2026-11-07",
+  "reported": true,
+  "photos_loaded": true,
+  "dc_photos": 1,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "other_photos": 0,
+  "stock_report": false,
+  "delivered": {
+   "red": 780,
+   "yellow": 420
+  },
+  "collected": null,
+  "stock": null,
+  "note": "No stock report was posted for this day. Delivered figures are from InfinityBox delivery challans; no BT gate pass was posted, so collections are not on record."
+ },
+ {
+  "date": "2026-11-08",
+  "delivered": {
+   "red": 585,
+   "yellow": 490,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 4404,
+   "yellow": 2226,
+   "glass": 2966,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-09",
+  "delivered": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 650,
+   "yellow": 560,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 3754,
+   "yellow": 1666,
+   "glass": 2966,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 0,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-10",
+  "delivered": {
+   "red": 585,
+   "yellow": 490,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 650,
+   "yellow": 560,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 3689,
+   "yellow": 1596,
+   "glass": 2966,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-11",
+  "delivered": {
+   "red": 650,
+   "yellow": 342,
+   "glass": 582,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 585,
+   "yellow": 770,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 3754,
+   "yellow": 1168,
+   "glass": 3548,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-12",
+  "delivered": {
+   "red": 0,
+   "yellow": 700,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 1235,
+   "yellow": 910,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 2519,
+   "yellow": 958,
+   "glass": 3548,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-13",
+  "delivered": {
+   "red": 325,
+   "yellow": 700,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 845,
+   "yellow": 560,
+   "glass": 960,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 1999,
+   "yellow": 398,
+   "glass": 2588,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 2,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-14",
+  "delivered": {
+   "red": 325,
+   "yellow": 420,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 195,
+   "yellow": 350,
+   "glass": 320,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 2129,
+   "yellow": 328,
+   "glass": 2268,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-15",
+  "delivered": {
+   "red": 650,
+   "yellow": 350,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 2779,
+   "yellow": 608,
+   "glass": 2268,
+   "spoon": 2050
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-16",
+  "delivered": {
+   "red": 2080,
+   "yellow": 1400,
+   "glass": 320,
+   "spoon": 1000
+  },
+  "collected": {
+   "red": 1170,
+   "yellow": 1120,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 3689,
+   "yellow": 980,
+   "glass": 2588,
+   "spoon": 3050
+  },
+  "reported": true,
+  "dc_photos": 4,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-17",
+  "delivered": {
+   "red": 780,
+   "yellow": 420,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 1300,
+   "yellow": 980,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 3169,
+   "yellow": 420,
+   "glass": 2588,
+   "spoon": 3050
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-18",
+  "delivered": {
+   "red": 455,
+   "yellow": 840,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 1235,
+   "yellow": 1050,
+   "glass": 0,
+   "spoon": 0,
+   "white": 343
+  },
+  "stock": {
+   "red": 2389,
+   "yellow": 210,
+   "glass": 2588,
+   "spoon": 3050,
+   "white": 261
+  },
+  "reported": true,
+  "dc_photos": 3,
+  "gp_photos": 1,
+  "checkin_photos": 1,
+  "photos_loaded": true,
+  "other_photos": 1,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-19",
+  "delivered": {
+   "red": 1170,
+   "yellow": 1050,
+   "glass": 0,
+   "spoon": 0,
+   "white": 0
+  },
+  "collected": {
+   "red": 910,
+   "yellow": 1050,
+   "glass": 0,
+   "spoon": 0,
+   "white": 182
+  },
+  "stock": {
+   "red": 2649,
+   "yellow": 210,
+   "glass": 2588,
+   "spoon": 3050,
+   "white": 79
+  },
+  "reported": true,
+  "dc_photos": 6,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-20",
+  "delivered": {
+   "red": 780,
+   "yellow": 840,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 975,
+   "yellow": 1050,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 2454,
+   "yellow": 100,
+   "glass": 2588,
+   "spoon": 3050
+  },
+  "reported": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 2,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-21",
+  "delivered": {
+   "red": 520,
+   "yellow": 490,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 260,
+   "yellow": 210,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 4339,
+   "yellow": 1190,
+   "glass": 2588,
+   "spoon": 3050
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true,
+  "note": "Two further lots dispatched late on 21 Nov (1,625 red, 840 yellow and 163 white plates) were received at site on the morning of 22 Nov and are shown under 22 Nov."
+ },
+ {
+  "date": "2026-11-22",
+  "delivered": {
+   "red": 1625,
+   "yellow": 840,
+   "white": 163,
+   "glass": 0
+  },
+  "collected": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0
+  },
+  "stock": {
+   "red": 3564,
+   "yellow": 1656,
+   "glass": 3686
+  },
+  "reported": true,
+  "dc_photos": 2,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true,
+  "note": "Includes two lots dispatched late on 21 Nov and received at site on the morning of 22 Nov (challans signed as received). The site stock report for this day showed no dispatch."
+ },
+ {
+  "date": "2026-11-23",
+  "delivered": {
+   "red": 1430,
+   "yellow": 1400,
+   "glass": 640
+  },
+  "collected": {
+   "red": 975,
+   "yellow": 792,
+   "glass": 320
+  },
+  "stock": {
+   "red": 4019,
+   "yellow": 2264,
+   "glass": 4006
+  },
+  "reported": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 4,
+  "photos_loaded": true,
+  "other_photos": 1,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-24",
+  "delivered": {
+   "red": 910,
+   "yellow": 770,
+   "glass": 0
+  },
+  "collected": {
+   "red": 910,
+   "yellow": 792,
+   "glass": 320
+  },
+  "stock": {
+   "red": 3564,
+   "yellow": 1634,
+   "glass": 3366
+  },
+  "reported": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 1,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-25",
+  "delivered": {
+   "red": 455,
+   "yellow": 770,
+   "glass": 640
+  },
+  "collected": {
+   "red": 1300,
+   "yellow": 1080,
+   "glass": 0
+  },
+  "stock": {
+   "red": 2719,
+   "yellow": 1346,
+   "glass": 4326
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-26",
+  "delivered": {
+   "red": 1430,
+   "yellow": 350,
+   "glass": 0
+  },
+  "collected": {
+   "red": 1430,
+   "yellow": 980,
+   "glass": 0
+  },
+  "stock": {
+   "red": 3174,
+   "yellow": 1302,
+   "glass": 4326
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-27",
+  "delivered": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0
+  },
+  "collected": {
+   "red": 975,
+   "yellow": 910,
+   "glass": 0
+  },
+  "stock": {
+   "red": 2199,
+   "yellow": 392,
+   "glass": 4326
+  },
+  "reported": true,
+  "dc_photos": 0,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-28",
+  "delivered": {
+   "red": 1365,
+   "yellow": 1120,
+   "glass": 0
+  },
+  "collected": {
+   "red": 260,
+   "yellow": 210,
+   "glass": 0
+  },
+  "stock": {
+   "red": 3304,
+   "yellow": 1302,
+   "glass": 4326
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-29",
+  "delivered": {
+   "red": 1300,
+   "yellow": 700,
+   "glass": 0
+  },
+  "collected": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0
+  },
+  "stock": {
+   "red": 4604,
+   "yellow": 2002,
+   "glass": 4326
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "photos_loaded": true,
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-11-30",
+  "delivered": {
+   "red": 260,
+   "yellow": 980
+  },
+  "collected": {
+   "red": 1040,
+   "yellow": 910
+  },
+  "stock": {
+   "red": 3824,
+   "yellow": 2072
+  },
+  "reported": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 4,
+  "photos_loaded": true,
+  "note": "4 InfinityBox staff on site: 2 on dishwashing, 2 on stock movement",
+  "other_photos": 0,
+  "stock_report": true
+ },
+ {
+  "date": "2026-12-01",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0
+  },
+  "collected": {
+   "red": 1430,
+   "yellow": 1050,
+   "glass": 0
+  },
+  "stock": {
+   "red": 2394,
+   "yellow": 1022,
+   "glass": 4326
+  },
+  "photos_loaded": true,
+  "dc_photos": 0,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0
+ },
+ {
+  "date": "2026-12-02",
+  "reported": true,
+  "stock_report": false,
+  "provisional": true,
+  "delivered": {
+   "red": 910,
+   "yellow": 1050
+  },
+  "collected": {
+   "red": 1365,
+   "yellow": 1120
+  },
+  "stock": null,
+  "note": "Provisional: today's stock report is not in yet. Figures are from the two delivery challans and the BT gate pass posted so far.",
+  "photos_loaded": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0
+ }
+]
