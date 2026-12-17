@@ -809,22 +809,333 @@
  {
   "date": "2026-12-02",
   "reported": true,
-  "stock_report": false,
-  "provisional": true,
+  "stock_report": true,
   "delivered": {
-   "red": 910,
-   "yellow": 1050
+   "red": 585,
+   "yellow": 700
   },
   "collected": {
    "red": 1365,
    "yellow": 1120
   },
-  "stock": null,
-  "note": "Provisional: today's stock report is not in yet. Figures are from the two delivery challans and the BT gate pass posted so far.",
+  "stock": {
+   "red": 1614,
+   "yellow": 602
+  },
+  "note": "An evening lot of 325 red and 350 yellow plates dispatched late on 2 Dec is counted in the stock report from 3 Dec.",
   "photos_loaded": true,
   "dc_photos": 2,
   "gp_photos": 1,
   "checkin_photos": 0,
+  "other_photos": 1
+ },
+ {
+  "date": "2026-12-03",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 910,
+   "yellow": 560,
+   "glass": 0
+  },
+  "collected": {
+   "red": 1235,
+   "yellow": 1120,
+   "glass": 0
+  },
+  "stock": {
+   "red": 1614,
+   "yellow": 392,
+   "glass": 4326
+  },
+  "note": "Red plate stock includes plates held on other floors.",
+  "photos_loaded": true,
+  "dc_photos": 3,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 1
+ },
+ {
+  "date": "2026-12-04",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 975,
+   "yellow": 770,
+   "white": 0,
+   "glass": 0,
+   "spoon": 0
+  },
+  "collected": {
+   "red": 845,
+   "yellow": 910,
+   "white": 0,
+   "glass": 0,
+   "spoon": 0
+  },
+  "stock": {
+   "red": 1744,
+   "yellow": 252,
+   "white": 242,
+   "glass": 4326,
+   "spoon": 3050
+  },
+  "photos_loaded": true,
+  "dc_photos": 3,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 1
+ },
+ {
+  "date": "2026-12-05",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 650,
+   "yellow": 700,
+   "glass": 0
+  },
+  "collected": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0
+  },
+  "stock": {
+   "red": 2394,
+   "yellow": 952,
+   "glass": 4326
+  },
+  "photos_loaded": true,
+  "dc_photos": 2,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "other_photos": 1
+ },
+ {
+  "date": "2026-12-06",
+  "reported": false,
+  "stock_report": false,
+  "delivered": {},
+  "collected": null,
+  "stock": null,
+  "note": "No deliveries, gate passes or stock report were posted for this day (Sunday).",
+  "photos_loaded": true,
+  "dc_photos": 0,
+  "gp_photos": 0,
+  "checkin_photos": 0,
   "other_photos": 0
+ },
+ {
+  "date": "2026-12-07",
+  "reported": true,
+  "stock_report": false,
+  "provisional": true,
+  "delivered": {
+   "red": 715,
+   "yellow": 560
+  },
+  "collected": {
+   "red": 1430,
+   "yellow": 1050
+  },
+  "stock": null,
+  "note": "Provisional: the stock report for this day is not in yet. Figures are from the delivery challans and BT gate passes posted.",
+  "photos_loaded": true,
+  "dc_photos": 3,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0
+ },
+ {
+  "date": "2026-12-08",
+  "reported": true,
+  "stock_report": false,
+  "provisional": true,
+  "delivered": {
+   "red": 1235,
+   "yellow": 980
+  },
+  "collected": {
+   "red": 1235,
+   "yellow": 1190
+  },
+  "stock": null,
+  "note": "Provisional: the stock report for this day is not in yet. Figures are from the delivery challans and BT gate passes posted. The evening challan was amended at site to add one crate of 70 yellow plates.",
+  "photos_loaded": true,
+  "dc_photos": 4,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0
+ },
+ {
+  "date": "2026-12-09",
+  "reported": true,
+  "stock_report": false,
+  "provisional": true,
+  "delivered": {
+   "red": 1300,
+   "yellow": 1540
+  },
+  "collected": {
+   "red": 1300,
+   "yellow": 1050
+  },
+  "stock": null,
+  "note": "Provisional: the stock report for this day is not in yet. Figures are from the delivery challans and BT gate passes posted. The two afternoon challans cover the same lot (650 red, 840 yellow plates including one crate added on the challan) and are counted once.",
+  "photos_loaded": true,
+  "dc_photos": 3,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0
+ },
+ {
+  "date": "2026-12-10",
+  "reported": true,
+  "stock_report": false,
+  "provisional": true,
+  "delivered": {
+   "red": 1170,
+   "yellow": 1120
+  },
+  "collected": {
+   "red": 1300,
+   "yellow": 1050
+  },
+  "stock": null,
+  "note": "Provisional: the stock report for this day is not in yet. Figures are from the delivery challans and BT gate passes posted.",
+  "photos_loaded": true,
+  "dc_photos": 4,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0
+ },
+ {
+  "date": "2026-12-11",
+  "reported": true,
+  "stock_report": false,
+  "provisional": true,
+  "delivered": {
+   "red": 1365,
+   "yellow": 770
+  },
+  "collected": {
+   "red": 910,
+   "yellow": 770
+  },
+  "stock": null,
+  "note": "Provisional: the stock report for this day is not in yet. Figures are from the delivery challans and BT gate passes posted.",
+  "photos_loaded": true,
+  "dc_photos": 3,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0
+ },
+ {
+  "date": "2026-12-12",
+  "reported": true,
+  "stock_report": false,
+  "provisional": true,
+  "delivered": {
+   "red": 780,
+   "yellow": 560
+  },
+  "collected": null,
+  "stock": null,
+  "note": "Provisional: the stock report for this day is not in yet. Figures are from the delivery challans and BT gate passes posted. No BT gate pass was posted for this day.",
+  "photos_loaded": true,
+  "dc_photos": 2,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "other_photos": 0
+ },
+ {
+  "date": "2026-12-13",
+  "reported": true,
+  "stock_report": false,
+  "provisional": true,
+  "delivered": {
+   "red": 1690,
+   "yellow": 1260
+  },
+  "collected": {
+   "red": 325,
+   "yellow": 490
+  },
+  "stock": null,
+  "note": "Provisional: the stock report for this day is not in yet. Figures are from the delivery challans and BT gate passes posted. The delivery lot was dispatched late on 13 Dec and received at site in the early hours of 14 Dec.",
+  "photos_loaded": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 2
+ },
+ {
+  "date": "2026-12-14",
+  "reported": true,
+  "stock_report": false,
+  "provisional": true,
+  "delivered": {
+   "red": 0,
+   "yellow": 0
+  },
+  "collected": {
+   "red": 1105,
+   "yellow": 770
+  },
+  "stock": null,
+  "note": "Provisional: the stock report for this day is not in yet. Figures are from the delivery challans and BT gate passes posted.",
+  "photos_loaded": true,
+  "dc_photos": 0,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 0
+ },
+ {
+  "date": "2026-12-15",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 1560,
+   "yellow": 1750
+  },
+  "collected": {
+   "red": 1430,
+   "yellow": 980,
+   "glass": 320
+  },
+  "stock": {
+   "red": 3174,
+   "yellow": 2142
+  },
+  "note": "Glasses collected are from the BT gate pass; the stock report covers plates only.",
+  "photos_loaded": true,
+  "dc_photos": 3,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 1
+ },
+ {
+  "date": "2026-12-16",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 1300,
+   "yellow": 980
+  },
+  "collected": {
+   "red": 1430,
+   "yellow": 1120,
+   "glass": 320
+  },
+  "stock": {
+   "red": 3044,
+   "yellow": 2002
+  },
+  "note": "Glasses collected are from the BT gate pass; the stock report covers plates only.",
+  "photos_loaded": true,
+  "dc_photos": 1,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 1
  }
 ]
