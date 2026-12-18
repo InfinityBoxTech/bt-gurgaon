@@ -81,6 +81,17 @@ table.mv th{color:var(--muted);font-weight:600}
 .months button{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:5px 12px;cursor:pointer;min-height:32px}
 .months button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .prov{color:var(--warn);font-size:12px}
+.sus-lead{font-size:15px;margin:18px 0 0;max-width:70ch}
+.sus-lead b{font-variant-numeric:tabular-nums}
+.kpi.green{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.kpi.green .v{color:var(--accent)}
+#chart-sus{width:100%;height:230px;display:block}
+#chart-sus .lbl{fill:var(--muted);font-size:10px}
+table.fx{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums;margin-top:4px}
+table.fx th,table.fx td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right}
+table.fx th:first-child,table.fx td:first-child{text-align:left}
+table.fx th{color:var(--muted);font-weight:600}
+.scroll{overflow-x:auto}
 footer{color:var(--muted);font-size:12px;margin-top:24px}
 @media (max-width:560px){details.day summary{grid-template-columns:1fr auto}.chips{grid-column:1/-1;justify-content:flex-start}}
 </style>
@@ -93,7 +104,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
     <p id="sub">InfinityBox daily service record</p>
   </header>
   <div class="bar">
-    <nav class="tabs" id="tabs"><button data-t="service" class="on">Service record</button><button data-t="esc">Escalations<span class="cnt" id="esc-cnt"></span></button></nav>
+    <nav class="tabs" id="tabs"><button data-t="service" class="on">Service record</button><button data-t="esc">Escalations<span class="cnt" id="esc-cnt"></span></button><button data-t="sus">Sustainability</button></nav>
     <div class="months" id="months" role="group" aria-label="Month"></div>
   </div>
   <div id="tab-service">
@@ -112,6 +123,21 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
     <div class="days" id="days"></div>
   </section>
   </div>
+  <div id="tab-sus" hidden>
+    <p class="sus-lead" id="sus-lead"></p>
+    <section class="kpis" id="sus-kpis"></section>
+    <section class="card">
+      <h2>Water saved per day, compared with washing on site</h2>
+      <svg id="chart-sus" role="img" aria-label="Water saved per day"></svg>
+      <div class="legend"><span><i class="sw" style="background:var(--accent)"></i>Litres of water saved</span></div>
+    </section>
+    <section class="card">
+      <h2>How we calculate it</h2>
+      <p class="note" id="sus-basis"></p>
+      <div class="scroll"><table class="fx" id="sus-fx"></table></div>
+      <p class="note" id="sus-src"></p>
+    </section>
+  </div>
   <div id="tab-esc" hidden>
     <section class="kpis" id="esc-kpis"></section>
     <div class="esc" id="esc"></div>
@@ -122,7 +148,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 <div class="lb" id="lb"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img alt=""><div class="cap"></div><button class="n" aria-label="Next">›</button></div>
 <script>
 (async function(){
-  const [allDaily, allPhotos, meta, allEscs] = await Promise.all(['data/daily.json','data/photos.json','data/meta.json','data/escalations.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>r.json())));
+  const [allDaily, allPhotos, meta, allEscs, IMP] = await Promise.all(['data/daily.json','data/photos.json','data/meta.json','data/escalations.json','data/impact.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>r.json())));
   const ITEMS = meta.items, PLATES=['red','yellow','white'];
   const fmtN = n => n==null ? '—' : n.toLocaleString('en-IN');
   const dLabel = s => new Date(s+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
@@ -165,7 +191,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
     ].forEach(([v,l,s])=>{const c=el('div','kpi'); c.append(el('div','v',v),el('div','l',l)); if(s) c.append(el('div','s',s)); kp.append(c);});
 
     draw=function(){
-      const W=svg.clientWidth,H=230,pad={l:44,r:6,t:10,b:22}; svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.innerHTML='';
+      if(!svg.clientWidth) return; const W=svg.clientWidth,H=230,pad={l:44,r:6,t:10,b:22}; svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.innerHTML='';
       const max=Math.max(1,...rep.map(r=>Math.max(plates(r.delivered)||0,plates(r.collected)||0)));
       const step=[250,500,750,1000,1500,2000].find(x=>x*4>=max)||1000, nice=step*4;
       const bw=(W-pad.l-pad.r)/nDays, ih=H-pad.t-pad.b;
@@ -233,10 +259,53 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
       c.append(el('span','st '+e.status, ST[e.status]+(e.status==='closed'&&e.closed?' · '+dShort(e.closed):'')));
       c.append(el('span','rs',e.response)); if(e.next) c.append(el('span','nx','Next: '+e.next)); elist.append(c);});
   }
+  // Sustainability tab: computed from items collected and washed at our facility (on-site washing baseline)
+  const PC=IMP.per_cycle;
+  const perItem=k=>{const f=IMP.items[k]; if(!f) return null; const cyc=(1/f.onsite_per_cycle-1/f.ib_per_cycle)*f.weight;
+    return {water:cyc*PC.water_l, kwh:cyc*PC.kwh, det:cyc*PC.detergent_l, co2:cyc*PC.kwh*PC.kg_co2_per_kwh};};
+  const dayImpact=r=>{const o={items:0,water:0,kwh:0,det:0,co2:0}; if(!r||!r.collected) return o;
+    for(const [k,v] of Object.entries(r.collected)){const f=perItem(k); if(!f||!v) continue; o.items+=v; o.water+=v*f.water; o.kwh+=v*f.kwh; o.det+=v*f.det; o.co2+=v*f.co2;} return o;};
+  const sumImp=rows=>rows.reduce((a,r)=>{const d=dayImpact(r); for(const k in a) a[k]+=d[k]; return a;},{items:0,water:0,kwh:0,det:0,co2:0});
+  const svgS=document.getElementById('chart-sus'); let drawSus=()=>{};
+  function renderSus(){
+    const rows=allDaily.filter(r=>r.date.startsWith(cur)), m=sumImp(rows), all=sumImp(allDaily);
+    const first=allDaily[0].date, mn=mName(cur).split(' ')[0];
+    const lead=document.getElementById('sus-lead'); lead.textContent='';
+    lead.append(`In ${mName(cur)}, `, el('b',null,fmtN(Math.round(m.items))), ` plates and glasses were collected from BT, washed at our facility and sent back for reuse. Washing them in our full-load dishwashers instead of on site saved about `, el('b',null,fmtN(Math.round(m.water))+' litres'), ` of water and avoided about `, el('b',null,fmtN(Math.round(m.co2))+' kg'), ` of CO₂e.`);
+    const k=document.getElementById('sus-kpis'); k.innerHTML='';
+    [[fmtN(Math.round(m.items)),'Items washed and reused',`${fmtN(Math.round(all.items))} since ${dShort(first)}`],
+     [fmtN(Math.round(m.water))+' L','Water saved',`${fmtN(Math.round(all.water))} L since ${dShort(first)}`],
+     [fmtN(Math.round(m.co2))+' kg','CO₂e avoided',`${fmtN(Math.round(all.co2))} kg since ${dShort(first)}`],
+     [fmtN(Math.round(m.kwh))+' kWh','Electricity saved',`${fmtN(Math.round(all.kwh))} kWh since ${dShort(first)}`],
+     [fmtN(Math.round(m.det))+' L','Detergent saved',`${fmtN(Math.round(all.det))} L since ${dShort(first)}`]
+    ].forEach(([v,l,s])=>{const c=el('div','kpi green'); c.append(el('div','v',v),el('div','l',l),el('div','s',s)); k.append(c);});
+    document.getElementById('sus-basis').textContent=`Baseline: ${IMP.baseline.toLowerCase()}. ${IMP.basis}. On-site dishwashers usually run part-full; our machines are loaded to full capacity, so the same items need about half the wash cycles, and with them the water, electricity and detergent.`;
+    const fx=document.getElementById('sus-fx'); fx.innerHTML='';
+    const hd=el('tr'); ['Item','Per cycle on site','Per cycle at InfinityBox','Water saved per item','CO₂e avoided per item'].forEach(h=>hd.append(el('th',null,h))); fx.append(hd);
+    Object.entries(IMP.items).forEach(([key,f])=>{ const p=perItem(key), tr=el('tr');
+      [f.label+(f.weight<1?` (counted as ${f.weight*100}% of a plate)`:''), f.weight<1?'—':String(f.onsite_per_cycle), f.weight<1?'—':String(f.ib_per_cycle), p.water.toFixed(3)+' L', (p.co2*1000).toFixed(1)+' g'].forEach(v=>tr.append(el('td',null,v))); fx.append(tr);});
+    document.getElementById('sus-src').textContent='Sources: '+IMP.sources+' Items counted are those on BT gate passes and the site stock report; days without a record are not counted.';
+    const [y,mo]=cur.split('-').map(Number), nDays=new Date(y,mo,0).getDate(), byD=Object.fromEntries(rows.map(r=>[r.date,r]));
+    drawSus=function(){ if(!svgS.clientWidth) return; const W=svgS.clientWidth,H=230,pad={l:44,r:6,t:10,b:22}; svgS.setAttribute('viewBox',`0 0 ${W} ${H}`); svgS.innerHTML='';
+      const vals=Array.from({length:nDays},(_,i)=>dayImpact(byD[`${cur}-${String(i+1).padStart(2,'0')}`]).water);
+      const max=Math.max(1,...vals), step=[25,50,100,150,200,250,500].find(x=>x*4>=max)||500, nice=step*4, bw=(W-pad.l-pad.r)/nDays, ih=H-pad.t-pad.b;
+      for(let g=0; g<=nice; g+=step){const yy=pad.t+ih-(g/nice)*ih; const ln=document.createElementNS(ns,'line'); ln.setAttribute('x1',pad.l); ln.setAttribute('x2',W-pad.r); ln.setAttribute('y1',yy); ln.setAttribute('y2',yy); ln.setAttribute('stroke','var(--line)'); svgS.append(ln);
+        const t=document.createElementNS(ns,'text'); t.setAttribute('x',pad.l-6); t.setAttribute('y',yy+3); t.setAttribute('text-anchor','end'); t.setAttribute('class','lbl'); t.textContent=g.toLocaleString('en-IN')+' L'; svgS.append(t);}
+      vals.forEach((v,i)=>{const x=pad.l+i*bw; if(v>0){const h=(v/nice)*ih, b=document.createElementNS(ns,'rect'); b.setAttribute('x',x+bw*0.18); b.setAttribute('width',Math.max(bw*0.64,1)); b.setAttribute('y',pad.t+ih-h); b.setAttribute('height',h); b.setAttribute('rx',1.5); b.setAttribute('fill','var(--accent)'); svgS.append(b);
+          const hit=document.createElementNS(ns,'rect'); hit.setAttribute('x',x); hit.setAttribute('width',bw); hit.setAttribute('y',pad.t); hit.setAttribute('height',ih); hit.setAttribute('fill','transparent');
+          const d=`${cur}-${String(i+1).padStart(2,'0')}`, di=dayImpact(byD[d]);
+          hit.addEventListener('mousemove',e=>{tip.style.display='block'; tip.style.left=Math.min(e.clientX+12,innerWidth-270)+'px'; tip.style.top=(e.clientY-50)+'px'; tip.textContent=`${dLabel(d)}: ${fmtN(di.items)} items washed · ${fmtN(Math.round(di.water))} L water saved · ${fmtN(Math.round(di.co2*10)/10)} kg CO₂e avoided`;});
+          hit.addEventListener('mouseleave',()=>tip.style.display='none'); svgS.append(hit);}
+        const every=bw<14?5:bw<22?2:1; if(i%every===0){const t=document.createElementNS(ns,'text'); t.setAttribute('x',x+bw/2); t.setAttribute('y',H-6); t.setAttribute('text-anchor','middle'); t.setAttribute('class','lbl'); t.textContent=i+1; svgS.append(t);}});
+    };
+    if(!document.getElementById('tab-sus').hidden) drawSus();
+  }
+  const _render=render; render=function(){_render(); renderSus();};
   render();
+  new ResizeObserver(()=>drawSus()).observe(svgS);
   new ResizeObserver(()=>draw()).observe(svg);
   document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
-    document.getElementById('tab-service').hidden=b.dataset.t!=='service'; document.getElementById('tab-esc').hidden=b.dataset.t!=='esc'; if(b.dataset.t==='service') draw();});
+    document.getElementById('tab-service').hidden=b.dataset.t!=='service'; document.getElementById('tab-esc').hidden=b.dataset.t!=='esc'; document.getElementById('tab-sus').hidden=b.dataset.t!=='sus'; if(b.dataset.t==='service') draw(); if(b.dataset.t==='sus') drawSus();});
   document.getElementById('foot').textContent=`Counts: InfinityBox daily stock report for the BT site (deliveries, breakfast/lunch/evening collections, stock at site). Delivered figures match InfinityBox delivery challans; collected figures match BT gate passes. Where no stock report was posted, figures come from the challans and gate passes. Last updated ${new Date(meta.updated).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'})} IST.`;
 })();
 </script>
