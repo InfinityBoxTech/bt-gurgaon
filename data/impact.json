@@ -1,0 +1,13 @@
+{
+ "baseline": "On-site washing",
+ "basis": "Items collected from BT and washed at the InfinityBox facility, compared with washing the same items in on-site dishwashers",
+ "per_cycle": {"water_l": 4, "kwh": 0.484, "detergent_l": 0.7, "kg_co2_per_kwh": 0.8145},
+ "items": {
+  "red":    {"label": "4CP red plates",    "onsite_per_cycle": 11, "ib_per_cycle": 22, "weight": 1},
+  "yellow": {"label": "6CP yellow plates", "onsite_per_cycle": 10, "ib_per_cycle": 20, "weight": 1},
+  "white":  {"label": "6CP white plates",  "onsite_per_cycle": 10, "ib_per_cycle": 20, "weight": 1},
+  "glass":  {"label": "Glasses",           "onsite_per_cycle": 11, "ib_per_cycle": 22, "weight": 0.5},
+  "spoon":  {"label": "Spoons",            "onsite_per_cycle": 11, "ib_per_cycle": 22, "weight": 0.4}
+ },
+ "sources": "InfinityBox impact calculator (on-site washing baseline): 4 L water, 0.484 kWh and 0.7 L detergent per dishwasher cycle; grid factor 0.8145 kg CO2 per kWh (GHG inventory for electricity in India). Glasses count as half a plate and cutlery as 40% of a plate."
+}
