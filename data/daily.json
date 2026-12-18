@@ -1137,5 +1137,29 @@
   "gp_photos": 1,
   "checkin_photos": 0,
   "other_photos": 1
+ },
+ {
+  "date": "2026-12-17",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 650,
+   "yellow": 700,
+   "glass": 640
+  },
+  "collected": {
+   "red": 1365,
+   "yellow": 980
+  },
+  "stock": {
+   "red": 2329,
+   "yellow": 1722
+  },
+  "note": "Glasses delivered are from the delivery challan; the stock report covers plates only. The evening lot was received at site shortly after midnight.",
+  "photos_loaded": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 1
  }
 ]
