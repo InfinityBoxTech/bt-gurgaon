@@ -89,5 +89,12 @@
   "response": "Site team confirmed challans will be written cleanly with the full BT address.",
   "status": "closed",
   "closed": "2026-12-08"
+ },
+ {
+  "raised": "2026-12-18",
+  "issue": "No fresh stock dispatched in the morning of 18 Dec",
+  "response": "Lot of 650 red and 700 yellow plates dispatched at 1:06 pm and the vehicle reached site at 2:02 pm the same day.",
+  "status": "closed",
+  "closed": "2026-12-18"
  }
 ]
