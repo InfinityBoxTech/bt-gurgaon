@@ -1185,5 +1185,28 @@
   "gp_photos": 1,
   "checkin_photos": 0,
   "other_photos": 1
+ },
+ {
+  "date": "2026-12-19",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 1495,
+   "yellow": 490
+  },
+  "collected": {
+   "red": 0,
+   "yellow": 0
+  },
+  "stock": {
+   "red": 3499,
+   "yellow": 2002
+  },
+  "note": "No BT gate pass was posted for this day; the stock report shows no used plates collected.",
+  "photos_loaded": true,
+  "dc_photos": 1,
+  "gp_photos": 0,
+  "checkin_photos": 0,
+  "other_photos": 1
  }
 ]
