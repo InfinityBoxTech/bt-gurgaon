@@ -1230,5 +1230,27 @@
   "gp_photos": 1,
   "checkin_photos": 0,
   "other_photos": 1
+ },
+ {
+  "date": "2026-12-21",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 0,
+   "yellow": 0
+  },
+  "collected": {
+   "red": 1235,
+   "yellow": 840
+  },
+  "stock": {
+   "red": 3546,
+   "yellow": 2881
+  },
+  "photos_loaded": true,
+  "dc_photos": 0,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 1
  }
 ]
