@@ -96,5 +96,12 @@
   "response": "Lot of 650 red and 700 yellow plates dispatched at 1:06 pm and the vehicle reached site at 2:02 pm the same day.",
   "status": "closed",
   "closed": "2026-12-18"
+ },
+ {
+  "raised": "2026-12-21",
+  "issue": "Morning-shift staff late on 21 and 22 Dec; afternoon shift uncovered on 21 Dec",
+  "response": "The staff member on site continued through the afternoon shift on 21 Dec. On 22 Dec the afternoon-shift staff member came in early and reached site at 9:19 am, and two more staff members started at site the same day after BT's approval.",
+  "status": "closed",
+  "closed": "2026-12-22"
  }
 ]

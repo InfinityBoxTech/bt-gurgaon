@@ -1252,5 +1252,32 @@
   "gp_photos": 1,
   "checkin_photos": 0,
   "other_photos": 1
+ },
+ {
+  "date": "2026-12-22",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 1105,
+   "yellow": 630,
+   "white": 121,
+   "glass": 2240
+  },
+  "collected": {
+   "red": 1430,
+   "yellow": 980,
+   "glass": 640
+  },
+  "stock": {
+   "red": 3221,
+   "yellow": 2531,
+   "glass": 5286
+  },
+  "note": "White plates delivered are from the delivery challan; the stock report covers red and yellow plates and glasses.",
+  "photos_loaded": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 1
  }
 ]
