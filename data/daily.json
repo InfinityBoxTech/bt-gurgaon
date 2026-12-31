@@ -1456,5 +1456,30 @@
   "gp_photos": 1,
   "checkin_photos": 0,
   "other_photos": 1
+ },
+ {
+  "date": "2026-12-30",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 780,
+   "yellow": 350,
+   "glass": 0
+  },
+  "collected": {
+   "red": 715,
+   "yellow": 700,
+   "glass": 960
+  },
+  "stock": {
+   "red": 4131,
+   "yellow": 2321,
+   "glass": 4598
+  },
+  "photos_loaded": true,
+  "dc_photos": 2,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 1
  }
 ]
