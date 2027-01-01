@@ -1481,5 +1481,31 @@
   "gp_photos": 1,
   "checkin_photos": 0,
   "other_photos": 1
+ },
+ {
+  "date": "2026-12-31",
+  "reported": true,
+  "stock_report": true,
+  "delivered": {
+   "red": 0,
+   "yellow": 0,
+   "glass": 0
+  },
+  "collected": {
+   "red": 260,
+   "yellow": 280,
+   "glass": 640
+  },
+  "stock": {
+   "red": 3871,
+   "yellow": 2041,
+   "glass": 3958
+  },
+  "note": "No fresh stock was dispatched this day; the stock report shows no plates or glasses delivered.",
+  "photos_loaded": true,
+  "dc_photos": 0,
+  "gp_photos": 1,
+  "checkin_photos": 0,
+  "other_photos": 1
  }
 ]
