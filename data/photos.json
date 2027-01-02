@@ -1328,5 +1328,26 @@
   "kind": "other",
   "caption": "Daily stock report",
   "src": "photos/3EB0C867683E3650653759.jpg"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "18:21",
+  "kind": "gp",
+  "caption": "BT gate pass · soiled plates sent for washing",
+  "src": "photos/AC626DD1ABC0DDA2E70789EEFA8D7F3E.jpg"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "23:42",
+  "kind": "dc",
+  "caption": "InfinityBox delivery challan",
+  "src": "photos/AC5330604386F2985540A2447561AB3A.jpg"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "01:33",
+  "kind": "other",
+  "caption": "Daily stock report",
+  "src": "photos/3EB029C96E50F624A5A1E9.jpg"
  }
 ]
